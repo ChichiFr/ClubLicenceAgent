@@ -1,0 +1,55 @@
+{
+  "label": "Demo checklist - synthetic FFBB-inspired workflow - season 2026",
+  "season": "2026",
+  "required_fields": [
+    {
+      "id": "identity_info",
+      "label_fr": "identité du joueur"
+    },
+    {
+      "id": "date_of_birth",
+      "label_fr": "date de naissance"
+    },
+    {
+      "id": "contact_info",
+      "label_fr": "coordonnées de contact"
+    },
+    {
+      "id": "age_category",
+      "label_fr": "catégorie d'âge"
+    }
+  ],
+  "required_documents": [
+    {
+      "id": "photo",
+      "label_fr": "photo d'identité"
+    },
+    {
+      "id": "medical_certificate_or_health_questionnaire",
+      "label_fr": "certificat médical ou questionnaire santé"
+    },
+    {
+      "id": "insurance_confirmation",
+      "label_fr": "choix ou confirmation d'assurance"
+    }
+  ],
+  "minor_required_fields": [
+    {
+      "id": "parent_guardian_info",
+      "label_fr": "informations du parent ou responsable légal"
+    }
+  ],
+  "minor_required_documents": [
+    {
+      "id": "parental_authorization",
+      "label_fr": "autorisation parentale"
+    }
+  ],
+  "conditional_documents": [
+    {
+      "id": "transfer_information",
+      "label_fr": "informations de mutation depuis l'ancien club",
+      "condition": "previous_club_transfer"
+    }
+  ]
+}

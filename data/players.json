@@ -1,0 +1,115 @@
+[
+  {
+    "player_id": "P-001",
+    "first_name": "Lucas",
+    "last_name": "Martin",
+    "date_of_birth": "2011-04-12",
+    "age_category": "U15",
+    "is_minor": true,
+    "parent_or_guardian_name": "Claire Martin",
+    "contact_email": "claire.martin@example.test",
+    "contact_phone": "06 11 22 33 44",
+    "payment_status": "confirmed",
+    "received_documents": [
+      "identity_info",
+      "date_of_birth",
+      "contact_info",
+      "age_category",
+      "parent_guardian_info",
+      "photo",
+      "insurance_confirmation"
+    ],
+    "registration_deadline": "2026-07-15",
+    "previous_club_transfer": false
+  },
+  {
+    "player_id": "P-002",
+    "first_name": "Emma",
+    "last_name": "Dubois",
+    "date_of_birth": "2009-09-03",
+    "age_category": "U18",
+    "is_minor": true,
+    "parent_or_guardian_name": "Marc Dubois",
+    "contact_email": "marc.dubois@example.test",
+    "contact_phone": "06 55 44 33 22",
+    "payment_status": "confirmed",
+    "received_documents": [
+      "identity_info",
+      "date_of_birth",
+      "contact_info",
+      "age_category",
+      "parent_guardian_info",
+      "parental_authorization",
+      "photo",
+      "medical_certificate_or_health_questionnaire",
+      "insurance_confirmation"
+    ],
+    "registration_deadline": "2026-07-20",
+    "previous_club_transfer": false
+  },
+  {
+    "player_id": "P-003",
+    "first_name": "Yanis",
+    "last_name": "Petit",
+    "date_of_birth": "2001-01-28",
+    "age_category": "Senior",
+    "is_minor": false,
+    "parent_or_guardian_name": "",
+    "contact_email": "yanis.petit@example.test",
+    "contact_phone": "06 77 88 99 00",
+    "payment_status": "not_received",
+    "received_documents": [
+      "identity_info",
+      "date_of_birth",
+      "contact_info",
+      "age_category",
+      "photo",
+      "medical_certificate_or_health_questionnaire",
+      "insurance_confirmation"
+    ],
+    "registration_deadline": "2026-07-10",
+    "previous_club_transfer": false
+  },
+  {
+    "player_id": "P-004",
+    "first_name": "Chloé",
+    "last_name": "Bernard",
+    "date_of_birth": "2013-11-08",
+    "age_category": "U13",
+    "is_minor": true,
+    "parent_or_guardian_name": "",
+    "contact_email": "",
+    "contact_phone": "",
+    "payment_status": "unclear",
+    "received_documents": [
+      "identity_info",
+      "date_of_birth",
+      "age_category",
+      "photo"
+    ],
+    "registration_deadline": "2026-07-18",
+    "previous_club_transfer": false
+  },
+  {
+    "player_id": "P-005",
+    "first_name": "Nora",
+    "last_name": "Garcia",
+    "date_of_birth": "2010-06-30",
+    "age_category": "U17",
+    "is_minor": true,
+    "parent_or_guardian_name": "Sofia Garcia",
+    "contact_email": "sofia.garcia@example.test",
+    "contact_phone": "06 12 12 12 12",
+    "payment_status": "pending",
+    "received_documents": [
+      "identity_info",
+      "date_of_birth",
+      "contact_info",
+      "age_category",
+      "parent_guardian_info",
+      "photo"
+    ],
+    "registration_deadline": "2026-06-29",
+    "previous_club_transfer": true
+  }
+]
