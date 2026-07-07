@@ -9,9 +9,20 @@ follow-up email draft.
 This project uses fake data only. It does not submit official FFBB licenses,
 process payments, interpret medical documents, or send real emails.
 
+## Demo video
+
+[Watch the demo video](https://youtu.be/R3JHwk0GqAM)
+
+## Screenshots
+
+![ClubLicence Agent dashboard](assets/dashboard-overview.jpeg)
+
+![Player file and file overview](assets/player-file-overview.jpeg)
+
 ## Current milestone
 
-The first runnable slice is deterministic:
+The current runnable slice includes a deterministic workflow, a Streamlit
+dashboard, and an ADK multi-agent demo path:
 
 ```text
 synthetic player file
@@ -22,8 +33,8 @@ synthetic player file
 -> dashboard display
 ```
 
-ADK and multi-agent orchestration will be added after the core rules are working
-and tested.
+The deterministic path remains the reliable demo fallback. The ADK path shows
+the agent orchestration around the same tested business rules.
 
 ## Setup
 
@@ -54,6 +65,7 @@ data/
 src/clublicence_agent/
   app.py              Streamlit dashboard
   workflow.py         End-to-end workflow function
+  agents/             ADK orchestration and specialist agents
   tools/              Deterministic business-rule tools
 tests/
   test_license_workflow.py
